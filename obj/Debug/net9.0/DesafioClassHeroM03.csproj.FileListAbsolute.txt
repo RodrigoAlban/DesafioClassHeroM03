@@ -1,0 +1,14 @@
+/home/ro/Documents/development/POO/DesafioClassHeroM03/bin/Debug/net9.0/DesafioClassHeroM03
+/home/ro/Documents/development/POO/DesafioClassHeroM03/bin/Debug/net9.0/DesafioClassHeroM03.deps.json
+/home/ro/Documents/development/POO/DesafioClassHeroM03/bin/Debug/net9.0/DesafioClassHeroM03.runtimeconfig.json
+/home/ro/Documents/development/POO/DesafioClassHeroM03/bin/Debug/net9.0/DesafioClassHeroM03.dll
+/home/ro/Documents/development/POO/DesafioClassHeroM03/bin/Debug/net9.0/DesafioClassHeroM03.pdb
+/home/ro/Documents/development/POO/DesafioClassHeroM03/obj/Debug/net9.0/DesafioClassHeroM03.GeneratedMSBuildEditorConfig.editorconfig
+/home/ro/Documents/development/POO/DesafioClassHeroM03/obj/Debug/net9.0/DesafioClassHeroM03.AssemblyInfoInputs.cache
+/home/ro/Documents/development/POO/DesafioClassHeroM03/obj/Debug/net9.0/DesafioClassHeroM03.AssemblyInfo.cs
+/home/ro/Documents/development/POO/DesafioClassHeroM03/obj/Debug/net9.0/DesafioClassHeroM03.csproj.CoreCompileInputs.cache
+/home/ro/Documents/development/POO/DesafioClassHeroM03/obj/Debug/net9.0/DesafioClassHeroM03.dll
+/home/ro/Documents/development/POO/DesafioClassHeroM03/obj/Debug/net9.0/refint/DesafioClassHeroM03.dll
+/home/ro/Documents/development/POO/DesafioClassHeroM03/obj/Debug/net9.0/DesafioClassHeroM03.pdb
+/home/ro/Documents/development/POO/DesafioClassHeroM03/obj/Debug/net9.0/DesafioClassHeroM03.genruntimeconfig.cache
+/home/ro/Documents/development/POO/DesafioClassHeroM03/obj/Debug/net9.0/ref/DesafioClassHeroM03.dll
